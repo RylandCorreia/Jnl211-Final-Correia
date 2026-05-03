@@ -1,0 +1,357 @@
+/* ---------- Base reset and body ---------- */
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	padding: 0;
+	background-color: #fbfaf7;
+	color: #1a1a1a;
+	font-family: "Source Sans 3", Georgia, serif;
+	font-size: 18px;
+	line-height: 1.7;
+	-webkit-font-smoothing: antialiased;
+}
+
+
+/* ---------- Page wrapper: responsive container ---------- */
+
+.page-wrapper {
+	max-width: 720px;
+	margin-left: auto;
+	margin-right: auto;
+	padding: 40px 24px 80px;
+}
+
+
+/* ---------- Site header ---------- */
+
+.site-header {
+	border-bottom: 1px solid #c9c3b6;
+	margin-bottom: 48px;
+	padding-bottom: 16px;
+}
+
+.kicker {
+	font-family: "Source Sans 3", sans-serif;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+	color: #0a2a5e;
+	margin: 0;
+}
+
+
+/* ---------- Headline block ---------- */
+
+.headline-block {
+	margin-bottom: 40px;
+}
+
+.section-tag {
+	font-family: "Source Sans 3", sans-serif;
+	font-size: 13px;
+	font-weight: 700;
+	letter-spacing: 1.5px;
+	text-transform: uppercase;
+	color: #bd3039;
+	margin: 0 0 16px 0;
+}
+
+.headline {
+	font-family: "Playfair Display", Georgia, serif;
+	font-size: 56px;
+	font-weight: 900;
+	line-height: 1.05;
+	color: #0a2a5e;
+	margin: 0 0 16px 0;
+	letter-spacing: -1px;
+}
+
+.deck {
+	font-family: "Lora", Georgia, serif;
+	font-size: 21px;
+	font-weight: 500;
+	font-style: italic;
+	line-height: 1.5;
+	color: #3a3a3a;
+	margin: 0 0 32px 0;
+}
+
+.byline-block {
+	border-top: 1px solid #c9c3b6;
+	border-bottom: 1px solid #c9c3b6;
+	padding: 14px 0;
+}
+
+.byline {
+	font-family: "Source Sans 3", sans-serif;
+	font-size: 14px;
+	font-weight: 700;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	color: #1a1a1a;
+	margin: 0 0 4px 0;
+}
+
+.dateline {
+	font-family: "Source Sans 3", sans-serif;
+	font-size: 12px;
+	font-weight: 400;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	color: #6a6a6a;
+	margin: 0;
+}
+
+
+/* ---------- Lede block ---------- */
+
+.lede-block {
+	margin-bottom: 48px;
+}
+
+.lede {
+	font-family: "Playfair Display", Georgia, serif;
+	font-size: 20px;
+	line-height: 1.55;
+	color: #1a1a1a;
+	margin: 0 0 24px 0;
+}
+
+.drop-cap {
+	font-family: "Playfair Display", Georgia, serif;
+	font-size: 64px;
+	font-weight: 900;
+	color: #bd3039;
+	float: left;
+	line-height: 0.9;
+	margin-right: 10px;
+	margin-top: 6px;
+	margin-bottom: -4px;
+}
+
+.nut-graf {
+	font-size: 18px;
+	line-height: 1.7;
+	color: #2a2a2a;
+	margin: 0;
+}
+
+
+/* ---------- Body sections ---------- */
+
+.body-section {
+	margin-bottom: 40px;
+}
+
+.subhead {
+	font-family: "Playfair Display", Georgia, serif;
+	font-size: 28px;
+	font-weight: 700;
+	color: #0a2a5e;
+	margin: 0 0 20px 0;
+	line-height: 1.2;
+	border-left: 4px solid #bd3039;
+	padding-left: 16px;
+}
+
+.body-copy {
+	font-family: "Source Sans 3", sans-serif;
+	font-size: 18px;
+	line-height: 1.75;
+	color: #1a1a1a;
+	margin: 0 0 20px 0;
+}
+
+
+/* ---------- Pull quote ---------- */
+
+.pull-quote {
+	margin: 32px 0;
+	padding: 24px 28px;
+	border-left: 4px solid #0a2a5e;
+	background-color: #f0ece3;
+}
+
+.pull-quote p {
+	font-family: "Lora", Georgia, serif;
+	font-size: 21px;
+	font-style: italic;
+	line-height: 1.55;
+	color: #1a1a1a;
+	margin: 0 0 12px 0;
+}
+
+.pull-quote cite {
+	font-family: "Source Sans 3", sans-serif;
+	font-size: 13px;
+	font-style: normal;
+	font-weight: 600;
+	letter-spacing: 1px;
+	text-transform: uppercase;
+	color: #6a6a6a;
+}
+
+
+/* ---------- Viz blocks (wider than body text) ---------- */
+
+.viz-block {
+	margin: 48px -60px;
+	padding: 0;
+}
+
+.viz-placeholder {
+	background-color: #f0ece3;
+	border: 2px dashed #c9c3b6;
+	border-radius: 4px;
+	padding: 80px 24px;
+	text-align: center;
+}
+
+.placeholder-label {
+	font-family: "Source Sans 3", sans-serif;
+	font-size: 14px;
+	font-weight: 700;
+	letter-spacing: 2px;
+	text-transform: uppercase;
+	color: #bd3039;
+	margin: 0 0 12px 0;
+}
+
+.placeholder-note {
+	font-family: "Source Sans 3", sans-serif;
+	font-size: 15px;
+	line-height: 1.5;
+	color: #6a6a6a;
+	font-style: italic;
+	margin: 0;
+	max-width: 480px;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.viz-caption {
+	font-family: "Source Sans 3", sans-serif;
+	font-size: 14px;
+	line-height: 1.5;
+	color: #6a6a6a;
+	margin-top: 12px;
+	padding: 0 64px;
+}
+
+.caption-label {
+	font-weight: 700;
+	color: #0a2a5e;
+}
+
+
+/* ---------- Kicker block ---------- */
+
+.kicker-block {
+	margin: 48px 0 40px 0;
+	padding: 32px 0;
+	border-top: 3px double #c9c3b6;
+	border-bottom: 3px double #c9c3b6;
+}
+
+.kicker-text {
+	font-family: "Source Sans 3", sans-serif;
+	font-size: 18px;
+	font-weight: 400;
+	font-style: normal;
+	line-height: 1.7;
+	color: #1a1a1a;
+	margin: 0;
+	text-align: left;
+}
+
+
+/* ---------- Footer ---------- */
+
+.story-footer {
+	margin-top: 40px;
+	padding-top: 24px;
+	border-top: 1px solid #c9c3b6;
+}
+
+.source-line {
+	font-family: "Source Sans 3", sans-serif;
+	font-size: 13px;
+	line-height: 1.5;
+	color: #6a6a6a;
+	margin: 0 0 8px 0;
+}
+
+.draft-note {
+	font-family: "Source Sans 3", sans-serif;
+	font-size: 12px;
+	font-style: italic;
+	line-height: 1.5;
+	color: #9a9a9a;
+	margin: 0;
+}
+
+
+/* ==========================================================================
+   Responsive adjustments for smaller screens
+   ========================================================================== */
+
+@media (max-width: 600px) {
+
+	.page-wrapper {
+		padding: 24px 18px 60px;
+	}
+
+	.headline {
+		font-size: 40px;
+	}
+
+	.deck {
+		font-size: 19px;
+	}
+
+	.lede {
+		font-size: 18px;
+	}
+
+	.drop-cap {
+		font-size: 52px;
+	}
+
+	.subhead {
+		font-size: 24px;
+	}
+
+	.body-copy {
+		font-size: 17px;
+	}
+
+	.pull-quote {
+		padding: 20px 20px;
+	}
+
+	.pull-quote p {
+		font-size: 19px;
+	}
+
+	.viz-block {
+		margin: 48px 0;
+	}
+
+	.viz-caption {
+		padding: 0 4px;
+	}
+
+	.viz-placeholder {
+		padding: 60px 18px;
+	}
+
+	.kicker-text {
+		font-size: 17px;
+	}
+
+}
